@@ -17,18 +17,12 @@ A proprietary data aggregation system that monitors critical global developments
 - **Unified "All" View:** A combined feed to monitor all intelligence categories simultaneously.
 - **Resilient Delivery:** Advanced retry logic with exponential backoff ensures data availability in high-stress environments.
 
-### 3. Country Risk Analysis
-In-depth security and resilience profiling for every nation.
-- **Aggregate Risk Scores:** Data-driven scoring (0-10) for national stability.
-- **Key Indicators:** Population, GDP, Government type, and primary security risks.
-- **Intelligence Summaries:** Situation reports for regional analysis.
-
-### 4. Market Insights
+### 3. Market Insights
 Monitor the global financial pulse.
 - **Digital Assets:** Real-time tracking for BTC, ETH, and other major cryptocurrencies via CoinGecko.
 - **Forex:** Live currency exchange rates and market trends.
 
-### 5. Driving Mode (Hands-Free)
+### 4. Driving Mode (Hands-Free)
 A distraction-free, voice-controlled news experience for users on the move.
 - **Voice Control (STT):** Command the app by voice: *"Read latest news"*, *"What happened today?"*, or category-specific requests like *"Give me Politics news"*.
 - **News Narration (TTS):** Professional text-to-speech engine reads summaries aloud.
