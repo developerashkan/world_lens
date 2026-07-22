@@ -1,0 +1,15 @@
+# Language Detection
+# Mark generated files as generated to hide them from language statistics
+*.g.dart linguist-generated
+*.freezed.dart linguist-generated
+
+# Mark platform-specific boilerplate as generated to focus on the core Dart implementation
+android/* linguist-generated
+ios/* linguist-generated
+web/* linguist-generated
+linux/* linguist-generated
+macos/* linguist-generated
+windows/* linguist-generated
+
+# Mark assets as vendored/generated if they shouldn't count
+assets/* linguist-vendored

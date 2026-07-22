@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Lens Globe</title>
+    <style>
+        body {
+            margin: 0;
+            background-color: #0b0e14;
+            overflow: hidden;
+        }
+        #globeViz {
+            width: 100vw;
+            height: 100vh;
+            /* Fixed stars background in CSS */
+            background-image: url('https://unpkg.com/three-globe/example/img/night-sky.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        /* Pulse Animation */
+        @keyframes pulse {
+            0% { transform: scale(0.8); opacity: 0.5; }
+            50% { transform: scale(1.2); opacity: 1; }
+            100% { transform: scale(0.8); opacity: 0.5; }
+        }
+
+        .pulse-marker {
+            animation: pulse 2s infinite ease-in-out;
+        }
+    </style>
+    <script src="https://unpkg.com/globe.gl@2.32.2/dist/globe.gl.min.js"></script>
+</head>
+<body>
+    <div id="globeViz"></div>
+    <script src="globe_logic.js"></script>
+</body>
+</html>
