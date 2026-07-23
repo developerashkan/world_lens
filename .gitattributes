@@ -1,10 +1,9 @@
-# Generated Dart
+# Dart generated
 *.g.dart linguist-generated
 *.freezed.dart linguist-generated
 *.gr.dart linguist-generated
-*.config.dart linguist-generated
 
-# Native platform projects
+# Flutter platforms
 android/** linguist-generated
 ios/** linguist-generated
 linux/** linguist-generated
@@ -19,8 +18,8 @@ web/manifest.json linguist-generated
 web/icons/** linguist-generated
 web/favicon.png linguist-generated
 
-# Generated build output
+# Build
 build/** linguist-generated
 
-# Assets
+# Generated assets
 assets/generated/** linguist-generated
