@@ -1,15 +1,20 @@
-# Language Detection
-# Mark generated files as generated to hide them from language statistics
+# Generated Dart files
 *.g.dart linguist-generated
 *.freezed.dart linguist-generated
 
-# Mark platform-specific boilerplate as generated to focus on the core Dart implementation
-android/* linguist-generated
-ios/* linguist-generated
-web/* linguist-generated
-linux/* linguist-generated
-macos/* linguist-generated
-windows/* linguist-generated
+# Ignore Flutter platform boilerplate
+android/** linguist-generated
+ios/** linguist-generated
+linux/** linguist-generated
+macos/** linguist-generated
+windows/** linguist-generated
 
-# Mark assets as vendored/generated if they shouldn't count
-assets/* linguist-vendored
+# Ignore generated web bootstrap files, but keep your own HTML
+web/flutter*.js linguist-generated
+web/flutter*.mjs linguist-generated
+web/flutter_service_worker.js linguist-generated
+web/favicon.png linguist-generated
+web/icons/** linguist-generated
+
+# Ignore generated assets (optional)
+assets/generated/** linguist-generated
