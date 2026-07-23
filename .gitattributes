@@ -1,20 +1,26 @@
-# Generated Dart files
+# Generated Dart
 *.g.dart linguist-generated
 *.freezed.dart linguist-generated
+*.gr.dart linguist-generated
+*.config.dart linguist-generated
 
-# Ignore Flutter platform boilerplate
+# Native platform projects
 android/** linguist-generated
 ios/** linguist-generated
 linux/** linguist-generated
 macos/** linguist-generated
 windows/** linguist-generated
 
-# Ignore generated web bootstrap files, but keep your own HTML
+# Flutter web generated files
 web/flutter*.js linguist-generated
 web/flutter*.mjs linguist-generated
 web/flutter_service_worker.js linguist-generated
-web/favicon.png linguist-generated
+web/manifest.json linguist-generated
 web/icons/** linguist-generated
+web/favicon.png linguist-generated
 
-# Ignore generated assets (optional)
+# Generated build output
+build/** linguist-generated
+
+# Assets
 assets/generated/** linguist-generated
