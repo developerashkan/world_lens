@@ -96,6 +96,18 @@ The project follows **Clean Architecture** principles to ensure scalability and 
    flutter run
    ```
 
+## 🗺️ Roadmap
+
+Future enhancements planned for World Lens:
+- [ ] **Real-time Satellite Imagery:** Integration of live satellite tiles for enhanced 3D visualization.
+- [ ] **AI-Powered Event Prediction:** Machine learning models to forecast potential regional escalations.
+- [ ] **Expanded Intelligence Sources:** Adding more regional OSINT feeds for deeper local insights.
+- [ ] **Community Reporting:** Allow users to submit verified local event data.
+
+## 🤝 Contribution
+
+Contributions are welcome! Whether it's reporting a bug, suggesting a feature, or submitting a pull request, your help is appreciated. 
+
 ## 📄 License
 
 This project is licensed under a **Proprietary Commercial License**. All commercial rights and income belong exclusively to the author. See the [LICENSE](file:///C:/Users/ASUS/StudioProjects/world_lens/LICENSE) file for details.
