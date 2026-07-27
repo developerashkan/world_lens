@@ -31,7 +31,7 @@ A distraction-free, voice-controlled news experience for users on the move.
 
 ## ⚡ Performance & Optimization
 
-World Lens is engineered for production-grade performance on mobile hardware:
+World Lens is engineered for production-grade performance on mobile hardware. It is currently in **Active Development (v1.0.0-alpha)**.
 - **GPU Isolation:** Uses `RepaintBoundary` to isolate expensive glassmorphism and 3D rendering cycles, reducing overhead during scrolling.
 - **Main-Thread Efficiency:** Critical data processing (Earthquake markers, Financial metrics) is pre-computed and memoized to prevent frame drops.
 - **Persistent Caching:** Powered by **Hive** for ultra-fast, local storage of news intelligence and country data.
